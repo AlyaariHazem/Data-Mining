@@ -1,0 +1,302 @@
+
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<title>Data Mining Starter — Summary Report</title>
+<style>
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif; margin:24px; line-height:1.45;}
+h1{margin:0 0 8px}
+h2{margin:24px 0 12px}
+.card{background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:16px;margin:12px 0;box-shadow:0 1px 4px rgba(0,0,0,.04)}
+pre{background:#0b1020;color:#e6edf3;padding:12px;border-radius:8px;overflow:auto}
+.small{color:#666;font-size:12px}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+img{max-width:100%;height:auto;border-radius:10px;border:1px solid #eee}
+table{border-collapse:collapse;width:100%}
+th,td{border:1px solid #e5e7eb;padding:8px;text-align:left}
+th{background:#f8fafc}
+</style>
+</head><body>
+<h1>📊 Data Mining — Summary Report</h1>
+<div class="small">Built from files in <code>reports/</code></div>
+<div class="card"><h2>Model Metrics (quick view)</h2><ul><li>Decision Tree — Accuracy: 0.6667</li><li>Naive Bayes — Accuracy: 0.6667</li><li>KMeans — Silhouette: 0.5312830249485827</li></ul></div><div class="card"><h2>Top Association Rules</h2><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>antecedents</th>
+      <th>consequents</th>
+      <th>support</th>
+      <th>confidence</th>
+      <th>lift</th>
+      <th>antecedent support</th>
+      <th>consequent support</th>
+      <th>representativity</th>
+      <th>leverage</th>
+      <th>conviction</th>
+      <th>zhangs_metric</th>
+      <th>jaccard</th>
+      <th>certainty</th>
+      <th>kulczynski</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>frozenset({'onion'})</td>
+      <td>frozenset({'tea'})</td>
+      <td>0.063</td>
+      <td>0.276</td>
+      <td>1.132</td>
+      <td>0.228</td>
+      <td>0.244</td>
+      <td>1.0</td>
+      <td>0.007368</td>
+      <td>1.044655</td>
+      <td>0.151493</td>
+      <td>0.154034</td>
+      <td>0.042746</td>
+      <td>0.267256</td>
+    </tr>
+    <tr>
+      <td>frozenset({'tea'})</td>
+      <td>frozenset({'onion'})</td>
+      <td>0.063</td>
+      <td>0.258</td>
+      <td>1.132</td>
+      <td>0.244</td>
+      <td>0.228</td>
+      <td>1.0</td>
+      <td>0.007368</td>
+      <td>1.040707</td>
+      <td>0.154699</td>
+      <td>0.154034</td>
+      <td>0.039115</td>
+      <td>0.267256</td>
+    </tr>
+    <tr>
+      <td>frozenset({'banana'})</td>
+      <td>frozenset({'bread'})</td>
+      <td>0.062</td>
+      <td>0.268</td>
+      <td>1.128</td>
+      <td>0.231</td>
+      <td>0.238</td>
+      <td>1.0</td>
+      <td>0.007022</td>
+      <td>1.041550</td>
+      <td>0.147280</td>
+      <td>0.152334</td>
+      <td>0.039893</td>
+      <td>0.264451</td>
+    </tr>
+    <tr>
+      <td>frozenset({'bread'})</td>
+      <td>frozenset({'banana'})</td>
+      <td>0.062</td>
+      <td>0.261</td>
+      <td>1.128</td>
+      <td>0.238</td>
+      <td>0.231</td>
+      <td>1.0</td>
+      <td>0.007022</td>
+      <td>1.039898</td>
+      <td>0.148633</td>
+      <td>0.152334</td>
+      <td>0.038367</td>
+      <td>0.264451</td>
+    </tr>
+    <tr>
+      <td>frozenset({'onion'})</td>
+      <td>frozenset({'apple'})</td>
+      <td>0.056</td>
+      <td>0.246</td>
+      <td>1.073</td>
+      <td>0.228</td>
+      <td>0.229</td>
+      <td>1.0</td>
+      <td>0.003788</td>
+      <td>1.022023</td>
+      <td>0.087620</td>
+      <td>0.139651</td>
+      <td>0.021549</td>
+      <td>0.245078</td>
+    </tr>
+    <tr>
+      <td>frozenset({'apple'})</td>
+      <td>frozenset({'onion'})</td>
+      <td>0.056</td>
+      <td>0.245</td>
+      <td>1.073</td>
+      <td>0.229</td>
+      <td>0.228</td>
+      <td>1.0</td>
+      <td>0.003788</td>
+      <td>1.021896</td>
+      <td>0.087734</td>
+      <td>0.139651</td>
+      <td>0.021427</td>
+      <td>0.245078</td>
+    </tr>
+    <tr>
+      <td>frozenset({'banana'})</td>
+      <td>frozenset({'onion'})</td>
+      <td>0.056</td>
+      <td>0.242</td>
+      <td>1.063</td>
+      <td>0.231</td>
+      <td>0.228</td>
+      <td>1.0</td>
+      <td>0.003332</td>
+      <td>1.019040</td>
+      <td>0.077373</td>
+      <td>0.138958</td>
+      <td>0.018684</td>
+      <td>0.244019</td>
+    </tr>
+    <tr>
+      <td>frozenset({'onion'})</td>
+      <td>frozenset({'banana'})</td>
+      <td>0.056</td>
+      <td>0.246</td>
+      <td>1.063</td>
+      <td>0.228</td>
+      <td>0.231</td>
+      <td>1.0</td>
+      <td>0.003332</td>
+      <td>1.019372</td>
+      <td>0.077073</td>
+      <td>0.138958</td>
+      <td>0.019004</td>
+      <td>0.244019</td>
+    </tr>
+    <tr>
+      <td>frozenset({'cheese'})</td>
+      <td>frozenset({'butter'})</td>
+      <td>0.049</td>
+      <td>0.233</td>
+      <td>1.042</td>
+      <td>0.210</td>
+      <td>0.224</td>
+      <td>1.0</td>
+      <td>0.001960</td>
+      <td>1.012174</td>
+      <td>0.050633</td>
+      <td>0.127273</td>
+      <td>0.012027</td>
+      <td>0.226042</td>
+    </tr>
+    <tr>
+      <td>frozenset({'butter'})</td>
+      <td>frozenset({'cheese'})</td>
+      <td>0.049</td>
+      <td>0.219</td>
+      <td>1.042</td>
+      <td>0.224</td>
+      <td>0.210</td>
+      <td>1.0</td>
+      <td>0.001960</td>
+      <td>1.011200</td>
+      <td>0.051546</td>
+      <td>0.127273</td>
+      <td>0.011076</td>
+      <td>0.226042</td>
+    </tr>
+    <tr>
+      <td>frozenset({'flour'})</td>
+      <td>frozenset({'sugar'})</td>
+      <td>0.058</td>
+      <td>0.250</td>
+      <td>1.037</td>
+      <td>0.232</td>
+      <td>0.241</td>
+      <td>1.0</td>
+      <td>0.002088</td>
+      <td>1.012000</td>
+      <td>0.046875</td>
+      <td>0.139759</td>
+      <td>0.011858</td>
+      <td>0.245332</td>
+    </tr>
+    <tr>
+      <td>frozenset({'sugar'})</td>
+      <td>frozenset({'flour'})</td>
+      <td>0.058</td>
+      <td>0.241</td>
+      <td>1.037</td>
+      <td>0.241</td>
+      <td>0.232</td>
+      <td>1.0</td>
+      <td>0.002088</td>
+      <td>1.011410</td>
+      <td>0.047431</td>
+      <td>0.139759</td>
+      <td>0.011281</td>
+      <td>0.245332</td>
+    </tr>
+    <tr>
+      <td>frozenset({'coffee'})</td>
+      <td>frozenset({'tomato'})</td>
+      <td>0.056</td>
+      <td>0.241</td>
+      <td>1.032</td>
+      <td>0.232</td>
+      <td>0.234</td>
+      <td>1.0</td>
+      <td>0.001712</td>
+      <td>1.009727</td>
+      <td>0.039807</td>
+      <td>0.136585</td>
+      <td>0.009634</td>
+      <td>0.240348</td>
+    </tr>
+    <tr>
+      <td>frozenset({'tomato'})</td>
+      <td>frozenset({'coffee'})</td>
+      <td>0.056</td>
+      <td>0.239</td>
+      <td>1.032</td>
+      <td>0.234</td>
+      <td>0.232</td>
+      <td>1.0</td>
+      <td>0.001712</td>
+      <td>1.009618</td>
+      <td>0.039910</td>
+      <td>0.136585</td>
+      <td>0.009526</td>
+      <td>0.240348</td>
+    </tr>
+    <tr>
+      <td>frozenset({'flour'})</td>
+      <td>frozenset({'milk'})</td>
+      <td>0.055</td>
+      <td>0.237</td>
+      <td>1.022</td>
+      <td>0.232</td>
+      <td>0.232</td>
+      <td>1.0</td>
+      <td>0.001176</td>
+      <td>1.006644</td>
+      <td>0.027841</td>
+      <td>0.134474</td>
+      <td>0.006600</td>
+      <td>0.237069</td>
+    </tr>
+  </tbody>
+</table></div><div class="card"><h2>Visuals</h2><div class="grid"><div><div class="small">eda_age.png</div><img src="eda_age.png" alt="eda_age.png"/></div><div><div class="small">eda_gender.png</div><img src="eda_gender.png" alt="eda_gender.png"/></div><div><div class="small">eda_income.png</div><img src="eda_income.png" alt="eda_income.png"/></div><div><div class="small">eda_target.png</div><img src="eda_target.png" alt="eda_target.png"/></div><div><div class="small">decision_tree_tree.png</div><img src="decision_tree_tree.png" alt="decision_tree_tree.png"/></div></div></div><div class="card"><h2>Raw Metrics Files</h2><h3>decision_tree.txt</h3><pre>Accuracy: 0.6667
+
+              precision    recall  f1-score   support
+
+           0       0.60      1.00      0.75         3
+           1       1.00      0.33      0.50         3
+
+    accuracy                           0.67         6
+   macro avg       0.80      0.67      0.62         6
+weighted avg       0.80      0.67      0.62         6</pre><h3>naive_bayes.txt</h3><pre>Accuracy: 0.6667
+
+              precision    recall  f1-score   support
+
+           0       0.67      0.67      0.67         3
+           1       0.67      0.67      0.67         3
+
+    accuracy                           0.67         6
+   macro avg       0.67      0.67      0.67         6
+weighted avg       0.67      0.67      0.67         6</pre><h3>kmeans.txt</h3><pre>Silhouette: 0.5312830249485827
+Centers shape: (4, 4)</pre></div></body></html>

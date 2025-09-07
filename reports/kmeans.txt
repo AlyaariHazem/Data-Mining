@@ -1,0 +1,2 @@
+Silhouette: 0.5312830249485827
+Centers shape: (4, 4)
